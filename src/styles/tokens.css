@@ -1,0 +1,56 @@
+/* Pomozen Design System Tokens — Dark & Light Themes + Inter Typography */
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/fonts/Inter-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/fonts/Inter-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/fonts/Inter-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+.theme-dark {
+  --bg-canvas: #191b27;
+  --bg-surface: #252838;
+  --bg-raised: #51404a;
+  --text-primary: #f8f8fc;
+  --text-muted: #b3b7c5;
+  --accent-primary: #ff806d;
+  --text-on-accent: #ffffff;
+  --border-subtle: #3b4052;
+  --border-active: #ff806d;
+  --switch-track-off: #51404a;
+  --switch-thumb-off: #b3b7c5;
+  --switch-track-on: #ff806d;
+  --switch-thumb-on: #ffffff;
+  --well-shadow: rgba(0, 0, 0, 0.25);
+}
+
+.theme-light {
+  --bg-canvas: #fff8f5;
+  --bg-surface: #ffffff;
+  --bg-raised: #f2d4ce;
+  --text-primary: #252b3a;
+  --text-muted: #737784;
+  --accent-primary: #f05b46;
+  --text-on-accent: #ffffff;
+  --border-subtle: #f1ded9;
+  --border-active: #f05b46;
+  --switch-track-off: #f2d4ce;
+  --switch-thumb-off: #ffffff;
+  --switch-track-on: #f05b46;
+  --switch-thumb-on: #ffffff;
+  --well-shadow: rgba(37, 43, 58, 0.08);
+}

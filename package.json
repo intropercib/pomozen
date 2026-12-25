@@ -1,12 +1,13 @@
 {
-  "name": "rspeedy-react-js",
+  "name": "pomozen",
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "build": "rspeedy build",
     "dev": "rspeedy dev",
     "format": "prettier --write .",
-    "preview": "rspeedy preview"
+    "preview": "rspeedy preview",
+    "test": "node --test tests/**/*.test.js"
   },
   "dependencies": {
     "@lynx-js/react": "^0.105.2"

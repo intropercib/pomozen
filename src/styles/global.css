@@ -1,0 +1,226 @@
+/* Pomozen Global Styles & Reusable Primitives */
+
+.app-root {
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-canvas);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: 'Inter', sans-serif;
+  margin-bottom: calc(16px + env(safe-area-inset-bottom));
+}
+
+text {
+  font-family: 'Inter', sans-serif;
+}
+
+.screen-container {
+  flex: 1;
+  width: 100%;
+  padding: 64px 24px 0 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.screen-scroll {
+  flex: 1;
+  width: 100%;
+}
+
+.screen-title {
+  color: var(--text-primary);
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+/* Primary Pill Button (342x56 -> 100%x56) */
+.primary-btn {
+  width: 100%;
+  height: 56px;
+  border-radius: 28px;
+  background-color: var(--accent-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.primary-btn-text {
+  color: var(--text-on-accent);
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Secondary Pill Button */
+.secondary-btn {
+  width: 100%;
+  height: 56px;
+  border-radius: 28px;
+  background-color: var(--bg-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.secondary-btn-text {
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Secondary Text Action Link */
+.secondary-link {
+  width: 100%;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.secondary-link-text {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Grouped Card */
+.grouped-card {
+  width: 100%;
+  background-color: var(--bg-surface);
+  border-radius: 24px;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.card-row {
+  width: 100%;
+  height: 72px;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-row-compact {
+  width: 100%;
+  height: 69px;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-row-label {
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.card-row-right {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-row-value {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.card-row-value-lg {
+  color: var(--text-primary);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.card-row-chevron {
+  color: var(--text-muted);
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.row-divider {
+  height: 1px;
+  background-color: var(--border-subtle);
+  margin: 0 20px;
+}
+
+/* Switch (52x32) */
+.switch-track {
+  width: 52px;
+  height: 32px;
+  border-radius: 16px;
+  padding: 3px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.switch-track-off {
+  background-color: var(--switch-track-off);
+  justify-content: flex-start;
+}
+
+.switch-track-on {
+  background-color: var(--switch-track-on);
+  justify-content: flex-end;
+}
+
+.switch-thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 13px;
+}
+
+.switch-thumb-off {
+  background-color: var(--switch-thumb-off);
+}
+
+.switch-thumb-on {
+  background-color: var(--switch-thumb-on);
+}
+
+/* Bottom Navigation Bar */
+.bottom-nav {
+  width: 100%;
+  height: 82px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.bottom-nav-tab {
+  flex: 1;
+  height: 58px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.bottom-nav-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.bottom-nav-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.bottom-nav-label-active {
+  color: var(--text-primary);
+}
