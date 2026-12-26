@@ -1,0 +1,13 @@
+source 'https://cdn.cocoapods.org/'
+source 'https://github.com/lynx-family/Specs.git'
+
+platform :ios, '13.0'
+
+target 'Pomozen' do
+  use_frameworks! :linkage => :static
+
+  pod 'Lynx', '3.8.0', :subspecs => ['Framework']
+  pod 'PrimJS', '3.8.0', :subspecs => ['quickjs', 'napi']
+  pod 'LynxService', '3.8.0', :subspecs => ['Image', 'Log']
+  pod 'SDWebImage', '5.19.0'
+end
