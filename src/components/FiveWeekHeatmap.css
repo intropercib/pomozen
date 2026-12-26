@@ -1,0 +1,63 @@
+.heatmap-card {
+  width: 100%;
+  background-color: var(--bg-surface);
+  border-radius: 24px;
+  padding: 14px 38px 18px 38px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 24px;
+}
+
+.heatmap-header-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.heatmap-day-label {
+  width: 26px;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.heatmap-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.heatmap-cell {
+  width: 18px;
+  height: 11px;
+  border-radius: 3px;
+}
+
+.heatmap-level-0 {
+  background-color: var(--bg-raised);
+  opacity: 1;
+}
+
+.heatmap-level-1 {
+  background-color: var(--accent-primary);
+  opacity: 0.43;
+}
+
+.heatmap-level-2 {
+  background-color: var(--accent-primary);
+  opacity: 0.61;
+}
+
+.heatmap-level-3 {
+  background-color: var(--accent-primary);
+  opacity: 0.79;
+}
+
+.heatmap-level-4 {
+  background-color: var(--accent-primary);
+  opacity: 0.97;
+}

@@ -1,0 +1,97 @@
+.week-selector {
+  width: 100%;
+  height: 52px;
+  border-radius: 26px;
+  background-color: var(--bg-surface);
+  padding: 0 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.week-nav-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.week-nav-arrow {
+  color: var(--text-primary);
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.week-nav-label {
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.insights-kpi-row {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.insights-kpi-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.insights-kpi-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 88px;
+}
+
+.insights-kpi-value {
+  color: var(--text-primary);
+  font-size: 38px;
+  font-weight: 500;
+}
+
+.insights-kpi-label {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+.insights-section-title {
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.adaptive-banner {
+  width: 100%;
+  background-color: var(--bg-surface);
+  border-radius: 20px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.adaptive-banner-title {
+  color: var(--accent-primary);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.adaptive-banner-body {
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 400;
+}
