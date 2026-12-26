@@ -1,0 +1,110 @@
+.timer-ring-wrapper {
+  width: 314px;
+  height: 314px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+}
+
+.timer-well {
+  width: 314px;
+  height: 314px;
+  border-radius: 157px;
+  background-color: transparent;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.timer-track {
+  width: 306px;
+  height: 306px;
+  border-radius: 153px;
+  border: 8px solid var(--bg-raised);
+  opacity: 0.35;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+}
+
+.timer-progress-container {
+  width: 306px;
+  height: 306px;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+}
+
+.timer-half-clip {
+  width: 153px;
+  height: 306px;
+  position: absolute;
+  top: 0;
+  overflow: hidden;
+}
+
+.timer-half-clip-right {
+  left: 153px;
+}
+
+.timer-half-clip-left {
+  left: 0;
+}
+
+.timer-half-circle {
+  width: 306px;
+  height: 306px;
+  border-radius: 153px;
+  border: 8px solid transparent;
+  position: absolute;
+  top: 0;
+}
+
+.timer-half-right {
+  left: -153px;
+  border-top-color: var(--accent-primary);
+  border-right-color: var(--accent-primary);
+  transform-origin: center center;
+}
+
+.timer-half-left {
+  left: 0;
+  border-bottom-color: var(--accent-primary);
+  border-left-color: var(--accent-primary);
+  transform-origin: center center;
+}
+
+.timer-inner-mask {
+  width: 290px;
+  height: 290px;
+  border-radius: 145px;
+  background-color: var(--bg-canvas);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.timer-digits {
+  color: var(--text-primary);
+  font-size: 76px;
+  font-weight: 500;
+  letter-spacing: -4px;
+  text-align: center;
+}
+
+.timer-status {
+  color: var(--text-muted);
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 8px;
+}
+
+.timer-status-muted {
+  color: var(--text-muted) !important;
+}

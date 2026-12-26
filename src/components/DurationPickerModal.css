@@ -1,0 +1,91 @@
+.picker-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 100;
+}
+
+.picker-sheet {
+  width: 100%;
+  background-color: var(--bg-surface);
+  border-top-left-radius: 28px;
+  border-top-right-radius: 28px;
+  padding: 24px 24px 36px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.picker-title {
+  color: var(--text-primary);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.picker-stepper {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+
+.picker-step-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 28px;
+  background-color: var(--bg-raised);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.picker-step-btn-text {
+  color: var(--text-primary);
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.picker-value {
+  color: var(--text-primary);
+  font-size: 36px;
+  font-weight: 600;
+  min-width: 120px;
+  text-align: center;
+}
+
+.picker-presets {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.picker-preset-chip {
+  padding: 10px 16px;
+  border-radius: 20px;
+  background-color: var(--bg-canvas);
+}
+
+.picker-preset-chip-active {
+  background-color: var(--accent-primary);
+}
+
+.picker-preset-text {
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.picker-preset-text-active {
+  color: var(--text-on-accent);
+}
